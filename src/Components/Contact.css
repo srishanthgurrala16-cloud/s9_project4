@@ -1,0 +1,118 @@
+.contact-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: "Segoe UI", sans-serif;
+  
+}
+
+.contact-title {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.contact-subtitle {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  opacity: 0.9;
+}
+
+.contact-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.contact-card {
+ 
+  color: #333;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Profile Card */
+.profile-card {
+  text-align: center;
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+ 
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  background: #fff;
+  padding: 10px;
+}
+
+.role {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* Info Card */
+.info-card h2 {
+  margin-bottom: 15px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  margin: 12px 0;
+  font-size: 1.05rem;
+}
+
+.info-item span {
+  font-size: 1.4rem;
+  margin-right: 12px;
+}
+
+/* Message Card */
+
+.message-card h2 {
+  margin-bottom: 15px;
+
+}
+
+.message-card input,
+.message-card textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+ 
+}
+
+.message-card textarea {
+  min-height: 100px;
+  resize: none;
+}
+
+.message-card button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.message-card button:hover {
+  opacity: 0.85;
+}
